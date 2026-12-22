@@ -20,7 +20,7 @@ replay sandbox only: no real funds, no wallet connection, no network.
 - Hourly risk cuts: a 3% trailing stop per position from its peak close,
   and a crash cut (median 3-bar return below -3.5%) that exits high-beta
   names and keeps a third of the SOL/JITOSOL/WETH core.
-- A 4%-of-equity no-trade band limits churn, since each side costs the
+- A 6%-of-equity no-trade band limits churn, since each side costs the
   10bp fee plus 5bp slippage. Slippage caps on orders refuse gap fills.
 - A late guardrail toggle guarantees the minimum-trades bar is reachable.
 

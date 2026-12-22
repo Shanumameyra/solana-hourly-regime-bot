@@ -16,7 +16,7 @@
 //    (from its peak close since entry) and a crash cut when the median
 //    3-bar return is below -3.5% (exit high-beta names, keep a third of
 //    the SOL/JITOSOL/WETH core).
-//  - A 4%-of-equity no-trade band limits churn: 10bp fee + 5bp slippage
+//  - A 6%-of-equity no-trade band limits churn: 10bp fee + 5bp slippage
 //    per side makes small hourly adjustments a guaranteed leak.
 // Deterministic: no clock, no randomness, no network, no environment reads.
 
@@ -26,7 +26,7 @@ const INIT_W = 0.11;
 const REB_EVERY = 12;
 const LOOK = 12;
 const STOP = 0.03;
-const BAND = 0.04;
+const BAND = 0.06;
 const CORE = new Set(['SOL', 'JITOSOL', 'WETH']);
 
 const history = new Map<string, number[]>();
